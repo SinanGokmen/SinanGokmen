@@ -4,9 +4,9 @@ Chemistry student at Istanbul Technical University (İTÜ), working on computati
 
 #### 🐝 CandleBee
 
-[CandleBee](https://sinangokmen.github.io/candlebee/) makes 30–45 second trading explainers built on real market data: chart replays, order-flow X-rays, concept explainers, quiz grids and 3D stories. Trading brands can order custom videos, paid per video. Every number on screen is checked in code; ads are clearly labelled.
+[CandleBee](https://candlebee.vercel.app/) makes 30–45 second trading explainers built on real market data: chart replays, order-flow X-rays, concept explainers, quiz grids and 3D stories. Trading brands can order custom videos, paid per video. Every number on screen is checked in code; ads are clearly labelled.
 
-- **Website:** [sinangokmen.github.io/candlebee](https://sinangokmen.github.io/candlebee/) ([source](https://github.com/SinanGokmen/candlebee))
+- **Website:** [candlebee.vercel.app](https://candlebee.vercel.app/) ([source](https://github.com/SinanGokmen/candlebee))
 - **Order flow screener:** [order-flow-screener](https://github.com/SinanGokmen/order-flow-screener), a free, open-source order flow terminal for crypto, metals and oil perpetuals (fork of [zadescoxp/order-flow-screener](https://github.com/zadescoxp/order-flow-screener), Apache-2.0)
 - **Contact:** sinangokmen07203@gmail.com
 
